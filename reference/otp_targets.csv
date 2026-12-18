@@ -1,0 +1,21 @@
+month,target_otp,status,source
+2025-01,0.74,assumed (winter weather; Jan-May avg must equal 0.778),S1
+2025-02,0.76,assumed,S1
+2025-03,0.79,assumed,S1
+2025-04,0.80,assumed,S1
+2025-05,0.80,assumed,S1
+2025-06,0.74,anchored: Jun-Aug 2025 avg = 0.73,S1
+2025-07,0.71,anchored: Jun-Aug 2025 avg = 0.73,S1
+2025-08,0.74,anchored: Jun-Aug 2025 avg = 0.73,S1
+2025-09,0.78,assumed (no public figure),-
+2025-10,0.79,assumed (no public figure),-
+2025-11,0.77,assumed (no public figure),-
+2025-12,0.74,assumed (winter; no public figure),S6
+2026-01,0.76,assumed (Jan-May avg must equal 0.792 so that Jan-Aug = 0.81),S1
+2026-02,0.77,assumed,S1
+2026-03,0.80,assumed,S1
+2026-04,0.81,assumed,S1
+2026-05,0.82,assumed,S1
+2026-06,0.83,anchored: Jun-Jul 2026 = 0.83,S1
+2026-07,0.83,anchored: Jun-Jul 2026 = 0.83,S1
+2026-08,0.86,anchored: Jun-Aug 2026 = 0.84,S1

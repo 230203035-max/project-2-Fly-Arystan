@@ -1,0 +1,24 @@
+iata,city_en,country,lat,lon,route_type,season
+ALA,Almaty,KZ,43.35,77.04,base,all
+NQZ,Astana,KZ,51.02,71.47,base,all
+SCO,Aktau,KZ,43.86,51.09,base,all
+CIT,Shymkent,KZ,42.36,69.48,domestic,all
+GUW,Atyrau,KZ,47.12,51.82,domestic,all
+AKX,Aktobe,KZ,50.25,57.21,domestic,all
+KGF,Karaganda,KZ,49.67,73.33,domestic,all
+KZO,Kyzylorda,KZ,44.71,65.59,domestic,all
+URA,Uralsk,KZ,51.15,51.54,domestic,all
+HSA,Turkistan,KZ,43.31,68.55,domestic,all
+UKK,Ust-Kamenogorsk,KZ,50.04,82.49,domestic,all
+PLX,Semey,KZ,50.35,80.23,domestic,all
+PWQ,Pavlodar,KZ,52.20,77.07,domestic,all
+KSN,Kostanay,KZ,53.21,63.55,domestic,all
+TAS,Tashkent,UZ,41.26,69.28,international,all
+SKD,Samarkand,UZ,39.70,66.98,international,all
+KUT,Kutaisi,GE,42.18,42.48,international,all
+URC,Urumqi,CN,43.91,87.47,international,all
+XIY,Xi'an,CN,34.45,108.75,international,all
+BUS,Batumi,GE,41.61,41.60,international,summer
+GZP,Alanya-Gazipasa,TR,36.30,32.30,international,summer
+IKU,Issyk-Kul (Tamchy),KG,42.59,76.71,international,summer
+GOX,Goa,IN,15.73,73.87,international,winter

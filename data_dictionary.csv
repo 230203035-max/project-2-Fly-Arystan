@@ -1,0 +1,30 @@
+column,meaning,type,unit,allowed_range,missing_code
+flight_id,Unique flight key: operating date + flight number,text,-,YYYYMMDD_FS7xxx,none
+date,Operating day of the aircraft,date (YYYY-MM-DD),day,2025-01-01 to 2026-08-26 (Wednesdays),none
+year,Year of the operating day,integer,year,2025 to 2026,none
+month,Month number,integer,month,1 to 12,none
+season,"winter = Nov-Mar, summer = Jun-Aug, shoulder = other months",categorical,-,winter / summer / shoulder,none
+flight_no,Flight number (one per aircraft line and leg),categorical,-,FS7011 to FS7286,none
+aircraft_id,Anonymised aircraft (not a real registration),categorical,-,AC01 to AC28,none
+aircraft_type,Aircraft type,categorical,-,A320-200 / A320neo,none
+seats,Seats on the aircraft type,integer,seats,180 / 188,none
+origin,Departure airport (IATA code),categorical,-,"23 airports, see reference/airports.csv",none
+destination,Arrival airport (IATA code),categorical,-,23 airports,none
+route_type,Domestic or international flight,categorical,-,domestic / international,none
+at_base,"1 if the flight leaves from a base (Almaty, Astana, Aktau)",binary,-,0 / 1,none
+leg_of_day,Number of the flight in the aircraft's day,integer,leg,1 to 6,none
+std,"Scheduled departure, local time",datetime (YYYY-MM-DD HH:MM),minute,06:00 to 00:59 next day,none
+std_hour,Hour of scheduled departure,integer,hour,0 to 23,none
+sched_block_min,Planned gate-to-gate time,numeric,minutes,40 to 295,none
+sched_ground_min,Planned time on the ground before this flight,numeric,minutes,30 to 120,"empty = first leg of the day (2,436 rows)"
+ground_buffer_min,Planned ground time above the 30-min minimum,numeric,minutes,0 to 90,empty = first leg of the day
+tight_turn,H0-2 group: 1 if planned ground time <= 35 min,binary,-,0 / 1,empty = first leg of the day
+inbound_arr_delay_min,How late the same aircraft arrived from its previous flight,numeric,minutes,-23 to 204,empty = first leg of the day
+inbound_late,H0-1 group: 1 if inbound_arr_delay_min > 15,binary,-,0 / 1,empty = first leg of the day
+dep_delay_min,TARGET (H0-1): actual minus scheduled departure,numeric,minutes,0 to 209,empty = actual departure time missing or impossible in raw (198 rows)
+delayed_15,TARGET (H0-2): 1 if dep_delay_min > 15 (not on time by the airline's OTP definition),binary,-,0 / 1,empty = same 198 rows
+arr_delay_min,Actual minus scheduled arrival,numeric,minutes,-23 to 224,none
+pax,Passengers on board,numeric,people,126 to 184,empty = -1 code or above seats in raw (147 rows)
+load_factor,pax / seats,numeric,share,0.70 to 0.98,empty = pax missing
+delay_reason,Main delay cause recorded for the flight,categorical,-,No delay / Late inbound aircraft / Weather / ATC / airport slot / Airport ground services / De-icing / Technical / Crew / Boarding / handling (airline),none
+big_delay_flag,1 if dep_delay_min > 180 (checked and kept),binary,-,0 / 1,none
